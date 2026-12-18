@@ -12,7 +12,7 @@
 | **Project Title** | Deployment and Monitoring of an Online Bookstore |
 | **Forked GitHub Repository** | https://github.com/Himani-0/SSED-ESE-Set-A |
 | **Implementation Branch** | `ese-set-a-submission` |
-| **Pull Request URL** | `PENDING_PR_URL` |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/158 |
 | **Frontend Docker Image** | `himanibhatt07/bookstore-frontend:v1.0.0` (https://hub.docker.com/r/himanibhatt07/bookstore-frontend) |
 | **Backend Docker Image** | `himanibhatt07/bookstore-backend:v1.0.1` (https://hub.docker.com/r/himanibhatt07/bookstore-backend) |
 | **Application Access URL** | `http://127.0.0.1:8088` *(local via `kubectl port-forward -n bookstore svc/frontend 8088:80`)* |

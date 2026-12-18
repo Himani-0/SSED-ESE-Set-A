@@ -10,7 +10,7 @@
 | **Examination** | ESE Set A |
 | **Forked GitHub Repository** | https://github.com/Himani-0/SSED-ESE-Set-A |
 | **Implementation Branch** | `ese-set-a-submission` |
-| **Pull Request URL** | `PENDING_PR_URL` |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/158 |
 | **Original Question Paper** | [QUESTION-PAPER.md](./QUESTION-PAPER.md) |
 
 ---
